@@ -1,0 +1,205 @@
+*{
+    margin-left: 0%;
+    margin-top: 0%;
+    margin-right: 0%;
+    font-family: "Poppins" ,sans-serif;
+}
+a{
+    text-decoration: none;
+}
+body{
+    background-color: #131615;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: "Poppins", sans-serif;
+}
+h1{
+   margin: 2.3%;
+   text-align: center;
+   text-decoration: underline;
+   color: #d1d5db
+}
+ul{
+   margin: 2.3%;
+   text-align: justify;
+   color: #d1d5db
+}
+h2{
+    text-align: center;
+    text-decoration: dotted;
+    color: #d1d5db
+}
+h3{
+    text-align: center;
+    text-decoration: dotted;
+    color: #d1d5db;
+    text-decoration: underline;
+}
+.div-titulo{
+    border: solid;
+    width: 100%;
+    padding: 0%;
+    display: flex;
+    justify-content: center;
+    background-image: url("./imgs/img-scale.jpg");
+}
+p{
+   color: #d1d5db;
+   text-align: justify;
+}
+.contato{
+    margin-top: 0%;
+    padding: 3.5px;
+    width: 100%;
+
+    height: 50px;
+    display: flex;
+    padding-left: 30px;
+    padding-right: 60px;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.whatsapp{
+    filter: saturate(55%);
+    justify-content: space-between;
+    display: flex;
+    border: transparent;
+    width: 120px;
+    height: 35px;
+    background-color: limegreen;
+    border-radius: 50px;
+    text-align: center;
+    transition: transform 0.3s ease, 
+    background-color 0.3s ease;
+    p{
+        color: #131615;
+        font-family: Arial, Helvetica, sans-serif;
+        margin: auto;
+    }
+    img{
+       border-radius: 50px; 
+    }
+}
+.instagram{
+    filter: saturate(55%);
+    justify-content: space-between;
+    display: flex;
+    border: transparent;
+    width: 120px;
+    height: 35px;
+    background-color: palevioletred;
+    border-radius: 50px;
+    text-align: center;
+    transition: transform 0.3s ease, 
+    background-color 0.3s ease;
+    p{
+        color: #131615;
+        font-family: Arial, Helvetica, sans-serif;
+        margin: auto;
+    }
+    img{
+       border-radius: 50px; 
+    }
+}
+.github{
+    filter: saturate(55%);
+    justify-content: space-between;
+    display: flex;
+    border: transparent;
+    width: 120px;
+    height: 35px;
+    background-color: rgb(173, 159, 133);
+    border-radius: 50px;
+    text-align: center;
+    transition: transform 0.3s ease, 
+    background-color 0.3s ease;
+    p{
+        color: #131615;
+        font-family: Arial, Helvetica, sans-serif;
+        margin: auto;
+    }
+    img{
+       border-radius: 50px; 
+    }
+}
+.linkedin{
+    filter: saturate(55%);
+    justify-content: space-between;
+    display: flex;
+    border: transparent;
+    width: 120px;
+    height: 35px;
+    background-color: rgb(75, 91, 236);
+    border-radius: 50px;
+    text-align: center;
+    transition: transform 0.3s ease, 
+    background-color 0.3s ease;
+    p{
+        color: #131615;
+        font-family: Arial, Helvetica, sans-serif;
+        margin: auto;
+    }
+    img{
+       border-radius: 50px; 
+    }
+}
+.whatsapp:hover{
+    filter: saturate(100%);
+    transition: filter 0.3s ease, 
+    background-color 0.3s ease;
+    transform: scale(1.08);
+    transition: transform 0.3s ease, 
+    background-color 0.3s ease;
+}
+.instagram:hover{
+    filter: saturate(100%);
+    transition: filter 0.3s ease, background-color 0.3s ease;
+    transform: scale(1.06);
+    transition: transform 0.3s ease, 
+    background-color 0.3s ease;
+}
+.github:hover{
+    filter: saturate(100%);
+    transition: filter 0.3s ease, background-color 0.3s ease;
+    transform: scale(1.06);
+    transition: transform 0.3s ease, 
+    background-color 0.3s ease;
+}
+.linkedin:hover{
+    filter: saturate(100%);
+    transition: filter 0.3s ease, background-color 0.3s ease;
+    transform: scale(1.06);
+    transition: transform 0.3s ease, 
+    background-color 0.3s ease;
+}
+.bio{
+  width: auto;
+  border: solid 3px white;
+  height: auto;
+  margin-top: 20px;
+  margin-right: 50px;
+  margin-left: 50px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 20px;
+  padding: 20px;
+}
+video{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 400px;
+    height: auto;
+    margin-left: 20px;
+    object-fit: fill;
+    border-radius: 15px;
+}
+.h3-lista{
+    text-align: justify;
+}
+.p-bio p{
+    text-indent: 2em; 
+}
