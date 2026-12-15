@@ -217,6 +217,9 @@ p{
   justify-content: space-between;
   border-radius: 20px;
   padding: 20px;
+  video{
+    border: solid 1.5px #d1d5db;
+  }
 }
 video{
     margin-top: 20px;
@@ -266,6 +269,7 @@ video{
   border-radius: 25px;
   background-repeat: no-repeat;
   background-size: cover;
+  filter: saturate(0%);
   padding: 2%;
   transition: filter 0.3s ease, 
     background-color 0.3s ease;
@@ -293,10 +297,10 @@ video{
 .card:hover{
     filter: saturate(100%);
     transition: filter 0.3s ease, 
-    background-color 0.3s ease;
+    filter 0.3s ease;
     transform: scale(1.03);
     transition: transform 0.3s ease, 
-    background-color 0.3s ease;
+    transform 0.3s ease;
 }
 .tec-fav-h1{
     margin-top: 60px;
@@ -315,4 +319,15 @@ footer{
 .projetos-h1{
     margin-top: 60px;
     margin-bottom: 60px;
+}
+.header-links a:hover{
+    transform: scale(1.12);
+    background-color: rgba(128, 128, 128, 0.329);
+    border-radius: 15px;
+    text-decoration: underline;
+}
+.header-links a{
+    text-decoration: none;
+    transition: transform 0.3s ease, 
+    transform 0.3s ease;
 }
